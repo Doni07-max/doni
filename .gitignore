@@ -1,0 +1,24 @@
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Don't commit node_modules if students decide to use build tools
+node_modules/
+npm-debug.log*
+
+# Don't commit build artifacts
+dist/
+build/
